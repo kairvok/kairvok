@@ -3,15 +3,15 @@
 
   # K A I R V O K
 
-  **WEB DEVELOPMENT · BACKEND · SOFTWARE ENGINEERING**
+  **DESENVOLVIMENTO WEB · BACKEND · ENGENHARIA DE SOFTWARE**
 
-  *Knowledge is independence.*
+  *Conhecimento é independência.*
 
 </div>
 
 ---
 
-## About me
+## Sobre mim
 
 Desenvolvedor web brasileiro, interessado em tecnologia,
 engenharia de software e desenvolvimento de soluções digitais.
@@ -29,9 +29,9 @@ compreendendo cada etapa do desenvolvimento, desde a
 estruturação do código até a persistência dos dados,
 segurança e publicação da aplicação.
 
-## Technology Stack
+## Tecnologias
 
-### Web Development
+### Desenvolvimento Web
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
@@ -40,13 +40,13 @@ segurança e publicação da aplicação.
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-### Currently Learning
+### Atualmente estudando
 
 ![PHP](https://img.shields.io/badge/PHP_8.5-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-334155?style=for-the-badge&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Development Tools
+### Ferramentas de desenvolvimento
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -54,38 +54,38 @@ segurança e publicação da aplicação.
 
 ---
 
-## Learning Roadmap
+## Jornada de aprendizado
 
-- [ ] PHP 8.5 — Core and Fundamentals
-- [ ] Programming Logic and Algorithms
-- [ ] Object-Oriented Programming
-- [ ] SQL and Relational Databases
-- [ ] MySQL and Database Modeling
-- [ ] PHP Data Objects — PDO
-- [ ] REST API Development
-- [ ] Authentication and Authorization
-- [ ] Application Security
-- [ ] Automated Testing
-- [ ] SOLID and Design Patterns
-- [ ] Software Architecture
+- [ ] PHP 8.5 — Fundamentos da linguagem
+- [ ] Lógica de programação e algoritmos
+- [ ] Programação orientada a objetos
+- [ ] SQL e bancos de dados relacionais
+- [ ] MySQL e modelagem de banco de dados
+- [ ] PHP Data Objects (PDO) — Acesso a dados
+- [ ] Desenvolvimento de APIs REST
+- [ ] Autenticação e autorização
+- [ ] Segurança de aplicações
+- [ ] Testes automatizados
+- [ ] Princípios SOLID e padrões de projeto
+- [ ] Arquitetura de software
 - [ ] Laravel
-- [ ] Linux and Docker
-- [ ] Deployment and Infrastructure
+- [ ] Linux e Docker
+- [ ] Publicação de aplicações e infraestrutura
 
 ---
 
-## Development Principles
+## Princípios de desenvolvimento
 
-- Understand before implementing.
-- Master the fundamentals.
-- Write clean and maintainable code.
-- Build with security in mind.
-- Learn from mistakes.
-- Pursue technical independence.
+- Compreender antes de implementar.
+- Dominar os fundamentos da programação.
+- Escrever códigos limpos e de fácil manutenção.
+- Desenvolver com segurança desde a concepção.
+- Aprender com os próprios erros.
+- Buscar independência e autonomia técnica.
 
 ---
 
-## Philosophy
+## Filosofia
 
 > Não apenas executar. Compreender.
 >
@@ -100,8 +100,8 @@ segurança e publicação da aplicação.
 
   **KAIRVOK**
 
-  *Understand. Build. Master.*
+  *Compreender. Construir. Dominar.*
 
-  **Knowledge is independence.**
+  **Conhecimento é independência.**
 
 </div>
